@@ -1,0 +1,138 @@
+.banner {
+  background-image: url(../images/banner-new.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 1020px;
+  padding-top: 40px;
+
+  color: var(--bg-color);
+
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+  }
+
+  &__info {}
+
+  &__title {
+    padding-top: 110px;
+    font-size: 100px;
+    font-weight: 900;
+    line-height: 100px;
+    color: var(--acc-color);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+  }
+
+  &__text {
+    font-size: 50px;
+    font-weight: 400;
+    line-height: 60px;
+    text-transform: uppercase;
+    margin-bottom: 45px;
+
+  }
+
+  &__text-top {
+    max-width: 695px;
+  }
+
+  &__subtitle {
+    // padding-top: 110px;
+    font-size: 100px;
+    font-weight: 900;
+    line-height: 100px;
+    color: var(--acc-color);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+  }
+
+  &__address {
+    font-size: 70px;
+    font-weight: 700;
+    line-height: 100px;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+    // text-decoration: none;
+  }
+
+  &__ads {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 100px;
+    // width: 600px;
+  }
+
+  &__ads-item {
+    background: rgba(217, 217, 216, 0.3);
+    // background: #fff;
+    border-radius: 30px;
+    height: 120px;
+    padding: 20px;
+    font-size: 30px;
+    line-height: 1;
+    color: var(--dark);
+    text-transform: uppercase;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-weight: 600;
+    text-align: center;
+
+  }
+
+  &__form {
+    background: rgba(217, 217, 216, 0.3);
+    // backdrop-filter: blur(10px);
+    // box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 340px;
+    height: 550px;
+    font-weight: 600;
+    text-align: center;
+    border-radius: 30px;
+    margin-top: 130px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+
+    p {
+      font-size: 40px;
+      line-height: 45px;
+      font-weight: 800;
+      color: var(--acc-color);
+      text-transform: uppercase;
+
+
+      span {
+        font-size: 50px;
+        color: var(--bg-color);
+      }
+    }
+
+
+  }
+
+  &__form-input {
+    border-radius: 30px;
+    background: #ccc;
+    color: var(--dark);
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 10px;
+    text-shadow: none;
+  }
+
+  &__form-btn {
+    width: 100%;
+    border-radius: 30px;
+    padding: 15px;
+    background: var(--acc-color);
+  }
+
+}

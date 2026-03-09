@@ -1,0 +1,66 @@
+:root {
+
+  --bg-color: #FFFAFA;
+  --acc-color: #C75C10;
+  --dark: #030303;
+  --font-unbounded: 'Unbounded', sans-serif;
+  --font-nunito: 'Nunito',
+    sans-serif;
+
+
+  --font-main: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-heading: 'Playfair Display', Georgia, serif;
+
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 8px 16px rgba(0,
+      245,
+      212, 0.2);
+  --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+
+
+  // new 
+
+
+}
+
+.icon-tg {
+  width: 24px;
+  height: 24px;
+  background: #0088CC;
+  border-radius: 5px;
+  padding: 2px;
+}
+
+a.active {
+  color: var(--acc-color);
+}
+
+.title {
+  font-family: var(--font-unbounded);
+  font-size: 44px;
+  line-height: 45px;
+  font-weight: 500;
+  border-bottom: 2px solid var(--acc-color);
+  width: fit-content;
+  padding: 10px 0px;
+  // border-radius: 15px;
+  margin-bottom: 40px;
+}
+
+.btn {
+  border-radius: 18px;
+  border: 2px solid var(--acc-color);
+  font-family: var(--font-unbounded);
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+
+  &:hover {
+
+
+    background-color: var(--acc-color);
+    // border: 2px solid var(--bg-color);
+    color: var(--dark);
+  }
+}

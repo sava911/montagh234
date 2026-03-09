@@ -1,0 +1,195 @@
+.price-slider {
+  padding: 100px 0;
+  background-image: url(../images/price-banner.jpg);
+  // background-color: var(--acc-color);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  &__items {
+    // display: grid;
+    // grid-template-columns: repeat(4, 1fr);
+    // gap: 20px;
+  }
+
+  &__item {
+    width: 342px;
+    background-color: var(--bg-color); // background: rgba(217, 217, 216, 0.3);
+    border-radius: 30px;
+    box-shadow: var(--shadow-md);
+    height: 608px;
+
+  }
+
+  &__inner {
+    padding: 20px;
+  }
+
+  &__subtitle {
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1;
+    padding: 10px 0;
+    // color: var(--acc-color);
+    margin-bottom: 60px;
+    text-transform: uppercase;
+    color: var(--bg-color);
+    border-bottom: 2px solid var(--acc-color);
+    width: fit-content;
+
+  }
+
+  &__img img {
+    width: 342px;
+    height: 230px;
+    object-fit: cover;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    // box-shadow: var(--shadow-md);
+    flex-shrink: 0;
+  }
+
+  &__title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: var(--acc-color);
+  }
+
+  &__list {
+    margin-bottom: 15px;
+  }
+
+  &__list li {
+    list-style: disc;
+    margin-left: 20px;
+    font-size: 13px;
+    opacity: 0.7;
+  }
+
+  &__info {
+    p {
+      font-weight: 600;
+      font-size: 18px;
+    }
+
+    span {
+      font-weight: 400;
+    }
+  }
+
+  .slick-slide {
+    width: 342px !important;
+    margin-right: 20px;
+  }
+
+  .slick-dots {
+    position: absolute;
+    bottom: -45px;
+    /* Adjust vertical position as needed */
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    /* Removes default list bullets */
+  }
+
+  /* Styling for each individual dot container (li) */
+  .slick-dots li {
+    margin: 0 5px;
+    /* Adjust spacing between dots */
+    padding: 0;
+  }
+
+  .slick-dots li button {
+    display: block;
+    width: 10px;
+    /* Set the size of the dot */
+    height: 10px;
+    padding: 0;
+    border-radius: 50%;
+    /* Makes the dots circular */
+    background-color: #ccc;
+    /* Inactive color */
+    border: none;
+    cursor: pointer;
+    font-size: 0;
+    /* Hides the default numbers inside the buttons */
+  }
+
+  .slick-dots li.slick-active button {
+    background-color: var(--acc-color);
+    /* Active color */
+  }
+
+  /* Optional: Hover effect */
+  .slick-dots li button:hover,
+  .slick-dots li.slick-active button:hover {
+    background-color: var(--acc-color);
+  }
+
+  // slick arrow 
+  .slick-prev:before,
+  .slick-next:before {
+    // content: "\f104";
+    // color: #ff428c;
+    /* Change the color */
+    font-size: 30px;
+    /* Change the size */
+    opacity: 1;
+    /* Make them fully visible */
+  }
+
+  /* Position arrows */
+  .slick-prev {
+    left: 20px;
+    /* Adjust position */
+    z-index: 1;
+    /* Ensure they are above the slides */
+  }
+
+  .slick-next {
+    right: 20px;
+    /* Adjust position */
+    z-index: 1;
+
+  }
+
+  /* Style the arrow container (button) itself */
+  .slick-arrow {
+    background-color: #f0f0f0;
+    /* Change background color */
+    border-radius: 50%;
+    /* Make them round */
+    height: 40px;
+    width: 40px;
+    padding-top: 5px;
+    position: relative;
+  }
+
+  .arrow__nex {
+    position: absolute;
+    top: 50%;
+    right: -45px;
+  }
+
+  .arrow__prev {
+    position: absolute;
+    top: 50%;
+    left: -45px;
+  }
+
+  /* Change style on hover */
+  .slick-arrow:hover {
+    background-color: #ccc;
+  }
+
+
+}
+
+
+
+.container {}

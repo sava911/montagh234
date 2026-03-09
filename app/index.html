@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />>
+  <link rel="stylesheet" href="css/style.min.css">
+  <title>Технология демонтажа</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header__inner">
+        <div class="logo">
+          <img src="images/icons/logo.svg" alt="Логотип">
+
+        </div>
+
+
+
+        <button class="burger-menu" type="button">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="header__nav">
+          <nav>
+            <ul class="menu">
+              <li><a href="page.html" class="">Цены</a></li>
+              <li><a href="#about" class="">О нас</a></li>
+              <li><a href="#footer">Контакты</a></li>
+            </ul>
+          </nav>
+          <div class="header__nav-icons">
+            <!-- <a href="#"><img src="images/icons/Whatsapp.svg" alt="WhatsApp"></a> -->
+            <a href="#"><img src="images/icons/telegram.svg" alt="Telegram"></a>
+            <a href="#"><img class="header__icons-tel" src="images/icons/tel.svg" alt="tel"></a>
+          </div>
+          <a class="header__nav-tel" href="tel:+79968552494">+7 929-949-59-29</a>
+
+        </div>
+
+        <button type="button" class="blue_btn btn popup" data-popup-id="examplePopup">
+          <span class="blue_btn__title ">Получить консультацию</span>
+        </button>
+
+        <div class="header__social">
+          <div class="header__icons">
+
+            <a href="#"><img class="icon-tg" src="images/icons/telegram.svg" alt="Telegram"></a>
+            <a href="#"><img src="images/icons/Max.svg" alt="Telegram"></a>
+            <a href="#"><img class="header__icons-tel" src="images/icons/tel.svg" alt="tel"></a>
+            <a class="header__tel" href="tel:+79968552494">+7 929-949-59-29</a>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Append Popups Here -->
+  <div class="site-popups"></div>
+
+  <!-- Hidden Popup Template (Can be cloned or reused) -->
+  <div id="examplePopup" class="popup-modal" style="display: none;">
+    <div class="popup-overlay">
+      <div class="popup-box">
+        <button class="close-popup">&times;</button>
+        <!-- <h2 class="popup-title">Создадим партнерство?</h2> -->
+        <form action="">
+          <div>
+            <label class="popup-modal__leb" for="fullName">Имя</label>
+            <input class="popup-modal__input" type="text" id="fullName" name="fullName" placeholder="Джонни Депп"
+              required>
+            <label class="popup-modal__leb" for="phone">Телефона</label>
+            <input class="popup-modal__input" type="tel" id="phone" name="phone" placeholder="+7 (996) 855-2494"
+              required>
+          </div>
+          <label class="popup-modal__leb" for="textarea">Проблема</label>
+          <textarea class="popup-modal__area" name="textarea" id="textarea"></textarea>
+
+          <label>
+            <input class="popup-modal__chek" type="radio" name="faux_checkbox" value="0" checked>
+            <span>Я даю согласие на обработку моих персональных данных в соответствии с политикой
+              конфиденциальности</span>
+          </label>
+
+          <button type="submit" class="popup-modal__btn btn">Отправить</button>
+          <p class="privacy-note">🔒 Ваша информация в безопасности и никогда не будет передана третьим лицам.
+            <a href="#">политики конфиденциальности</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+  <main>
+
+
+
+    <!-- banner -->
+    <section class="banner">
+      <div class="container">
+        <div class="banner__inner">
+          <div class="banner__info">
+            <h1 class="banner__title">демонтаж</h1>
+            <p class="banner__text banner__text-top">Квартир и помещений любой сложности</p>
+            <h2 class="banner__subtitle">снос</h2>
+            <p class="banner__text">домов и зданий за 1 день</p>
+            <p class="banner__address">В москве и области</p>
+
+          </div>
+          <div class="banner__form">
+            <p>просчитаем
+              стоимость демонтажа
+              за <span>10</span> минут
+            </p>
+            <form action="#">
+              <div>
+                <input class="banner__form-input" type="text" id="fullName" name="fullName" placeholder="Имя" required>
+                <input class="banner__form-input" type="tel" id="phone" name="phone" placeholder="+7 929-949-59-29"
+                  required>
+                <div class="form-group">
+                  <input type="checkbox" id="css">
+                  <label for="css">Я даю согласие на обработку моих персональных данных в соответствии с политикой
+                    конфиденциальности</label>
+                </div>
+
+              </div>
+              <button type="submit" class="banner__form-btn btn">Узнать стоимость</button>
+            </form>
+          </div>
+        </div>
+        <div class="banner__ads">
+          <div class="banner__ads-item">
+
+            <p>работаем <br> по договору</p>
+          </div>
+          <div class="banner__ads-item">
+
+            <p>Гарантия фиксированной цены</p>
+          </div>
+          <div class="banner__ads-item">
+
+            <p> вывоз строительного мусора на полигон</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- services -->
+    <section class="services">
+      <div class="container">
+        <div class="services__inner">
+          <div class="services__item">
+            <h3 class="services__title">НАШИ НАПРАВЛЕНИЯ</h3>
+            <div class="tabMenu">
+              <button class="tab active">Комплексный демонтаж</button>
+              <button class="tab">Частичный демонтаж</button>
+              <button class="tab">Снос домов и зданий</button>
+              <button class="tab">Расчистка участка</button>
+              <button class="tab">Вывоз строительного мусора</button>
+            </div>
+
+            <div class="tabContent">
+              <div class="content active">
+                <div class="tabContent__inner">
+                  <div class="tabContent__info">
+                    <div class="tabContent__info-wr">
+                      <h4>Комплексный демонтаж <span>от 1500 ₽/м²</span></h4>
+                      <ul>
+                        <li>Квартиры «под ноль» </li>
+                        <li>Коммерческие помещения</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                      </ul>
+                    </div>
+                    <button class="tabContent__btn btn">Рассчитать стоимость</button>
+                  </div>
+                  <div class="tabContent__images">
+                    <img src="images/services/1.jpg" alt="services">
+                    <img src="images/services/2.jpg" alt="services">
+                    <img src="images/services/3.jpg" alt="services">
+                    <img src="images/services/4.jpg" alt="services">
+                  </div>
+
+                </div>
+              </div>
+              <div class="content">
+                <div class="tabContent__inner">
+                  <div class="tabContent__info">
+                    <div class="tabContent__info-wr">
+                      <h4>Комплексный демонтаж 2</h4>
+                      <ul>
+                        <li>Квартиры «под ноль» </li>
+                        <li>Коммерческие помещения</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                      </ul>
+                    </div>
+                    <button class="tabContent__btn btn">Рассчитать стоимость</button>
+                  </div>
+                  <div class="tabContent__images">
+                    <img src="images/services/1.jpg" alt="services">
+                    <img src="images/services/2.jpg" alt="services">
+                    <img src="images/services/3.jpg" alt="services">
+                    <img src="images/services/4.jpg" alt="services">
+                  </div>
+
+                </div>
+              </div>
+              <div class="content">
+                <div class="tabContent__inner">
+                  <div class="tabContent__info">
+                    <div class="tabContent__info-wr">
+                      <h4>Комплексный демонтаж 3</h4>
+                      <ul>
+                        <li>Квартиры «под ноль» </li>
+                        <li>Коммерческие помещения</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                      </ul>
+                    </div>
+                    <button class="tabContent__btn btn">Рассчитать стоимость</button>
+                  </div>
+                  <div class="tabContent__images">
+                    <img src="images/services/1.jpg" alt="services">
+                    <img src="images/services/2.jpg" alt="services">
+                    <img src="images/services/3.jpg" alt="services">
+                    <img src="images/services/4.jpg" alt="services">
+                  </div>
+
+                </div>
+              </div>
+              <div class="content">
+                <div class="tabContent__inner">
+                  <div class="tabContent__info">
+                    <div class="tabContent__info-wr">
+                      <h4>Комплексный демонтаж 4</h4>
+                      <ul>
+                        <li>Квартиры «под ноль» </li>
+                        <li>Коммерческие помещения</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                      </ul>
+                    </div>
+                    <button class="tabContent__btn btn">Рассчитать стоимость</button>
+                  </div>
+                  <div class="tabContent__images">
+                    <img src="images/services/1.jpg" alt="services">
+                    <img src="images/services/2.jpg" alt="services">
+                    <img src="images/services/3.jpg" alt="services">
+                    <img src="images/services/4.jpg" alt="services">
+                  </div>
+
+                </div>
+              </div>
+              <div class="content">
+                <div class="tabContent__inner">
+                  <div class="tabContent__info">
+                    <div class="tabContent__info-wr">
+                      <h4>Комплексный демонтаж 5</h4>
+                      <ul>
+                        <li>Квартиры «под ноль» </li>
+                        <li>Коммерческие помещения</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                        <li>Подготовка к ремонту/перепланировке</li>
+                      </ul>
+                    </div>
+                    <button class="tabContent__btn btn">Рассчитать стоимость</button>
+                  </div>
+                  <div class="tabContent__images">
+                    <img src="images/services/1.jpg" alt="services">
+                    <img src="images/services/2.jpg" alt="services">
+                    <img src="images/services/3.jpg" alt="services">
+                    <img src="images/services/4.jpg" alt="services">
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+    <!-- price-slider -->
+    <section class="price-slider">
+      <div class="container">
+        <h2 class="price-slider__subtitle">Наши работы</h2>
+        <div class="price-slider__items center ">
+          <div class="price-slider__item">
+            <div class="price-slider__img">
+              <img src="images/services/1.jpg" alt="">
+            </div>
+            <div class="price-slider__inner">
+              <h4 class="price-slider__title">Комплексный демонтаж</h4>
+              <ul class="price-slider__list">
+                <li>Квартиры «под ноль» </li>
+                <li>Коммерческие помещения</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+              </ul>
+              <div class="price-slider__info">
+                <p>Срок: <span>10 дней</span></p>
+                <p>Бригада: <span>3 человека</span></p>
+                <p>Вывоз строительного мусора: <br> <span>5 контейнеров</span></p>
+
+              </div>
+            </div>
+
+          </div>
+          <div class="price-slider__item">
+            <div class="price-slider__img">
+              <img src="images/services/1.jpg" alt="">
+            </div>
+            <div class="price-slider__inner">
+              <h4 class="price-slider__title">Комплексный демонтаж</h4>
+              <ul class="price-slider__list">
+                <li>Квартиры «под ноль» </li>
+                <li>Коммерческие помещения</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+              </ul>
+              <div class="price-slider__info">
+                <p>Срок: <span>10 дней</span></p>
+                <p>Бригада: <span>3 человека</span></p>
+                <p>Вывоз строительного мусора: <br> <span>5 контейнеров</span></p>
+
+              </div>
+            </div>
+
+          </div>
+
+          <div class="price-slider__item">
+            <div class="price-slider__img">
+              <img src="images/services/1.jpg" alt="">
+            </div>
+            <div class="price-slider__inner">
+              <h4 class="price-slider__title">Комплексный демонтаж</h4>
+              <ul class="price-slider__list">
+                <li>Квартиры «под ноль» </li>
+                <li>Коммерческие помещения</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+              </ul>
+              <div class="price-slider__info">
+                <p>Срок: <span>10 дней</span></p>
+                <p>Бригада: <span>3 человека</span></p>
+                <p>Вывоз строительного мусора: <br> <span>5 контейнеров</span></p>
+
+              </div>
+            </div>
+
+          </div>
+          <div class="price-slider__item">
+            <div class="price-slider__img">
+              <img src="images/services/1.jpg" alt="">
+            </div>
+            <div class="price-slider__inner">
+              <h4 class="price-slider__title">Комплексный демонтаж</h4>
+              <ul class="price-slider__list">
+                <li>Квартиры «под ноль» </li>
+                <li>Коммерческие помещения</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+                <li>Подготовка к ремонту/перепланировке</li>
+              </ul>
+              <div class="price-slider__info">
+                <p>Срок: <span>10 дней</span></p>
+                <p>Бригада: <span>3 человека</span></p>
+                <p>Вывоз строительного мусора: <span>5 контейнеров</span></p>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+  <footer></footer>
+  <script src="js/main.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+</body>
+
+</html>
